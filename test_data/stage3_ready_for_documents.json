@@ -1,0 +1,20 @@
+{
+    "conversation_id": "conv_stage3_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "client",
+            "message": "I want to start SIP of 15000 per month. I have decided on the amount and ready to proceed."
+        },
+        {
+            "timestamp": "2025-01-15T10:05:00Z",
+            "sender": "system",
+            "message": "Excellent! For starting your ₹15,000 monthly SIP, we'll need to collect some documents and information. Are you a resident Indian or NRI?"
+        },
+        {
+            "timestamp": "2025-01-15T10:07:00Z",
+            "sender": "client",
+            "message": "I am a resident Indian. What documents do you need?"
+        }
+    ]
+}

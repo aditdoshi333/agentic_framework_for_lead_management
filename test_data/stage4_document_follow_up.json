@@ -1,0 +1,15 @@
+{
+    "conversation_id": "conv_stage4_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "system",
+            "message": "For starting your ₹10,000 monthly SIP, please share the following documents: 1. Latest Aadhaar Card, 2. PAN Card, 3. Cancelled Cheque, 4. Mobile number and Email ID confirmation, 5. Occupation details, 6. Income range. We'll also need nominee details."
+        },
+        {
+            "timestamp": "2025-01-15T14:30:00Z",
+            "sender": "client",
+            "message": "I haven't been able to arrange all documents yet. Can you give me some more time?"
+        }
+    ]
+}

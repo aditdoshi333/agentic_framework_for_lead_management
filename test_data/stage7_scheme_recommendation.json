@@ -1,0 +1,15 @@
+{
+    "conversation_id": "conv_stage7_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "system",
+            "message": "Perfect! Your E-mandate has been set up successfully. Now we can recommend suitable mutual fund schemes for your ₹20,000 monthly SIP."
+        },
+        {
+            "timestamp": "2025-01-15T10:15:00Z",
+            "sender": "client",
+            "message": "Yes, please suggest some good schemes. I want long-term growth and can take moderate risk. Also, can I talk to your senior advisor before finalizing?"
+        }
+    ]
+}

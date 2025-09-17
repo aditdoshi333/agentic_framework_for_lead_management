@@ -1,0 +1,10 @@
+agents:
+  PlannerAgent:
+    prompt_file: "prompts/planning_agent_prompt.txt"
+    model: "gemini"
+    mcp_servers: [] # No tools needed
+
+  ConversationAgent:
+    prompt_file: "prompts/conversation_agent_prompt.txt"
+    model: "gemini"
+    mcp_servers: [] # No external tools needed for conversation analysis

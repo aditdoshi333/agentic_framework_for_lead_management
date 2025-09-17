@@ -1,0 +1,10 @@
+{
+    "conversation_id": "conv_stage1_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "client",
+            "message": "Hello"
+        }
+    ]
+}

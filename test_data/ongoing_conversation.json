@@ -1,0 +1,27 @@
+{
+    "conversation_id": "conv_67890",
+    "lead_info": {
+        "name": "Rahul Gupta",
+        "phone": "+91-9123456789",
+        "email": "rahul.gupta@email.com",
+        "lead_source": "referral",
+        "investment_interest": "equity_funds"
+    },
+    "messages": [
+        {
+            "timestamp": "2025-01-15T09:00:00Z",
+            "sender": "client",
+            "message": "Hello, I want to invest in equity mutual funds"
+        },
+        {
+            "timestamp": "2025-01-15T09:05:00Z",
+            "sender": "system",
+            "message": "Hello Rahul! Thank you for your interest in equity mutual funds. They're a great way to build long-term wealth. To help me recommend the best options for you, could you tell me what investment amount you're considering?"
+        },
+        {
+            "timestamp": "2025-01-15T09:10:00Z",
+            "sender": "client",
+            "message": "I'm thinking of investing around 50,000 rupees. What's the minimum amount needed?"
+        }
+    ]
+}

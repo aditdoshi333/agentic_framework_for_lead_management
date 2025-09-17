@@ -1,0 +1,20 @@
+{
+    "conversation_id": "conv_stage9_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "client",
+            "message": "Hi, I am an NRI living in Dubai. I want to start SIP investments in India. Is this possible?"
+        },
+        {
+            "timestamp": "2025-01-15T10:10:00Z",
+            "sender": "system",
+            "message": "Dear Sir/Ma'am, Greetings from Nettsplore Marketers Private Limited! Yes, we do assist NRI clients with mutual fund investments. The process is slightly different from resident Indians."
+        },
+        {
+            "timestamp": "2025-01-15T10:15:00Z",
+            "sender": "client",
+            "message": "Great! I want to invest $2000 equivalent in rupees monthly. What documents will I need as an NRI?"
+        }
+    ]
+}

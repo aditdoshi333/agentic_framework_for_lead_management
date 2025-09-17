@@ -1,0 +1,15 @@
+{
+    "conversation_id": "conv_stage6_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "system",
+            "message": "Great! You have successfully completed the IIN confirmation. Now we need to set up the E-Bank Mandate for your monthly SIP transactions."
+        },
+        {
+            "timestamp": "2025-01-15T10:30:00Z",
+            "sender": "client",
+            "message": "I got the E-mandate link. Should I use Aadhaar or Net Banking for verification?"
+        }
+    ]
+}

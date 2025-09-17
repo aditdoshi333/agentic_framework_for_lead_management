@@ -1,0 +1,17 @@
+{
+    "conversation_id": "conv_12345",
+    "lead_info": {
+        "name": "Priya Sharma",
+        "phone": "+91-9876543210",
+        "email": "priya.sharma@email.com",
+        "lead_source": "website_form",
+        "investment_interest": "mutual_funds"
+    },
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:30:00Z",
+            "sender": "client",
+            "message": "Hi, I'm interested in investment options. I saw your website and would like to know more about mutual funds."
+        }
+    ]
+}

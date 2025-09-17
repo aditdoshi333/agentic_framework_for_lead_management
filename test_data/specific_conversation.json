@@ -1,0 +1,17 @@
+{
+    "conversation_id": "conv_test123",
+    "lead_info": {
+        "name": "Rajesh Kumar",
+        "phone": "+91-9876543210",
+        "email": "rajesh@email.com",
+        "lead_source": "referral",
+        "investment_interest": "sip"
+    },
+    "messages": [
+        {
+            "timestamp": "2025-01-15T14:30:00Z",
+            "sender": "client",
+            "message": "Hello, my friend Amit recommended you. I already have some mutual funds with HDFC but I want to start SIP of 10,000 rupees per month. I am 35 years old and want to invest for my daughter's education after 15 years. I am okay with moderate risk."
+        }
+    ]
+}

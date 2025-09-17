@@ -1,0 +1,15 @@
+{
+    "conversation_id": "conv_stage8_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "system",
+            "message": "We have received an email from NSE notifying us that your SIP transaction of ₹12,000/- has been declined due to insufficient balance."
+        },
+        {
+            "timestamp": "2025-01-15T10:30:00Z",
+            "sender": "client",
+            "message": "Oh no! I forgot about the SIP date. My salary comes on 5th but SIP was scheduled for 3rd. Can you help me process it now?"
+        }
+    ]
+}

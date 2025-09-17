@@ -1,0 +1,20 @@
+{
+    "conversation_id": "conv_stage2_001",
+    "messages": [
+        {
+            "timestamp": "2025-01-15T10:00:00Z",
+            "sender": "client",
+            "message": "Hi, I want to start investing in mutual funds. Can you help me?"
+        },
+        {
+            "timestamp": "2025-01-15T10:05:00Z",
+            "sender": "system",
+            "message": "Dear Sir/Ma'am, Greetings from Nettsplore Marketers Private Limited! Welcome to our investment services. Thank you for your interest in mutual funds. We're here to help you explore suitable investment options. To better understand your needs, could you please share your preferred investment amount range and whether you're interested in SIP (monthly) or lumpsum investment?"
+        },
+        {
+            "timestamp": "2025-01-15T10:08:00Z",
+            "sender": "client",
+            "message": "I want to invest 25,000 rupees through SIP monthly. I am 28 years old and want to build wealth for long term."
+        }
+    ]
+}
