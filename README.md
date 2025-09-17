@@ -1,6 +1,6 @@
-# 🏢 Nettsplore Lead Management System
+# 🏢 Agentic Lead Management System
 
-A sophisticated multi-agent AI system designed for investment companies to handle lead conversations, document processing, and meeting scheduling. Built specifically for **Nettsplore Marketers Private Limited** to streamline mutual fund investment workflows.
+A sophisticated multi-agent AI system designed for investment companies to handle lead conversations, document processing, and meeting scheduling. 
 
 ## 🌟 Features
 
@@ -245,18 +245,7 @@ uv run python main_lead_management.py
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
 
-This project is proprietary software developed for **Nettsplore Marketers Private Limited**.
 
-## 🆘 Support
-
-For support and questions:
-- **Email**: nettsplore@gmail.com
-- **Company**: Nettsplore Marketers Private Limited
-
----
-
-**Built with ❤️ for Nettsplore Marketers Private Limited** 
 
 
